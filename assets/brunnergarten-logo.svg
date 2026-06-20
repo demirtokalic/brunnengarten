@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="260" viewBox="0 0 920 260" role="img" aria-label="Zum Brunnergarten Logo">
+  <defs>
+    <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#78B66A"/><stop offset="1" stop-color="#2F5D3A"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F7DFA4"/><stop offset="1" stop-color="#D8A64B"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="260" fill="none"/>
+  <g transform="translate(35,34)">
+    <circle cx="94" cy="94" r="88" fill="#172116" stroke="url(#gold)" stroke-width="7"/>
+    <path d="M53 132 C45 87 74 52 113 56 C156 61 176 101 159 137 C143 171 94 176 66 151" fill="url(#leaf)"/>
+    <path d="M68 145 C93 120 118 96 151 72" stroke="#FFF7E8" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <path d="M74 91 C95 96 111 109 120 132" stroke="#FFF7E8" stroke-width="6" fill="none" stroke-linecap="round" opacity=".85"/>
+    <path d="M110 70 C123 92 132 114 134 146" stroke="#FFF7E8" stroke-width="6" fill="none" stroke-linecap="round" opacity=".85"/>
+    <path d="M61 169 H156" stroke="url(#gold)" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <text x="250" y="106" font-family="Georgia, 'Times New Roman', serif" font-size="66" font-weight="700" fill="#172116" letter-spacing="-1.8">Zum Brunnergarten</text>
+  <text x="254" y="163" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="900" fill="#2F5D3A" letter-spacing="4">BIERGARTEN · WIRTSHAUS · BALKAN-GRILL</text>
+  <text x="257" y="205" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="800" fill="#76624A" letter-spacing="3">DAS KLEINE PARADIES IM GRÜNEN SCHWABING</text>
+</svg>
